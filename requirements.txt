@@ -1,0 +1,2 @@
+# AWS Lambda includes boto3 in the Python runtime, so the deployment bundle has
+# no third-party runtime packages.

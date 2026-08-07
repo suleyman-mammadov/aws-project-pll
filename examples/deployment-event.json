@@ -1,0 +1,7 @@
+{
+  "application": "payment-api",
+  "version": "1.4.2",
+  "environment": "test",
+  "status": "failed",
+  "message": "Lambda package could not be deployed"
+}
